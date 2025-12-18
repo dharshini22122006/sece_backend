@@ -1,0 +1,20 @@
+let products=[
+    {
+        id:"1",
+        title:"premium bag",
+        price:"20000",
+        img:"https://res.cloudinary.com/dhdepk5ib/image/upload/v1757696461/samples/ecommerce/leather-bag-gray.jpg"
+    },
+    {
+        id:"2",
+        title:"chair",
+        price:"10000",
+        img:"https://res.cloudinary.com/dhdepk5ib/image/upload/v1757696469/samples/chair-and-coffee-table.jpg"
+    },
+    {
+        id:"3",
+        title:"watch",
+        price:"50000",
+        img:"https://res.cloudinary.com/dhdepk5ib/image/upload/v1757696459/samples/ecommerce/analog-classic.jpg"
+    }
+]

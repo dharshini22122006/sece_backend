@@ -1,0 +1,6 @@
+//it will ignore some files and then push other files
+.env
+node_modules
+# package.json have track of all the dependencies,so if i just send the package.json they use
+# npm install - it will automatically install the necessary dependencies
+# node_modules are heavy so dont push it
